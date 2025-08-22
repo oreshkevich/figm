@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Интересные факты о животных</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles1.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">Животные</div>
+                <ul class="nav-links">
+                    <li><a href="./index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="#"><i class="fas fa-paw"></i> Млекопитающие</a></li>
+                    <li><a href="#"><i class="fas fa-dove"></i> Птицы</a></li>
+                    <li><a href="#"><i class="fas fa-fish"></i> Рыбы</a></li>
+                    <li><a href="#"><i class="fas fa-spider"></i> Насекомые</a></li>
+                    <li><a href="#"><i class="fas fa-info-circle"></i> О нас</a></li>
+                </ul>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+        <div class="header-content">
+            <h1 class="header-title">Удивительный мир животных</h1>
+            <p>Открой для себя интересные факты о братьях наших меньших</p>
+        </div>
+    </header>
+
+
+    <main class="main">
+        <div class="container">
+            <div class="audio-video">
+                <h3 class="audio-video-title">Слушайте аудио</h3>
+                <audio controls>
+                    <source src="./Привет.mp3" type="audio/mpeg">
+                    Ваш браузер не поддерживает аудио.
+                </audio>
+                <video id="video" class="video" controls preload="metadata">
+                    <source src="resources/myvideo.mp4" type="video/mp4">
+                    <source src="resources/myvideo.webm" type="video/webm">
+                    <track label="English" kind="captions" srclang="en" src="resources/myvideo-en.vtt" default>
+                    <track label="Deutsch" kind="captions" srclang="de" src="resources/myvideo-de.vtt">
+                    <track label="Español" kind="captions" srclang="es" src="resources/myvideo-es.vtt">
+                </video>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/2M1BmfHlOEI?si=5cf4r_oMNUWxBeyo"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2023 Интересные факты о животных</p>
+            <p>Сайт создан для любителей природы и животных</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
